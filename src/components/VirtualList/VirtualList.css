@@ -1,0 +1,8 @@
+.virtual-list {
+  height: 100%;
+  width: 100%;
+}
+
+.virtual-list [data-virtuoso-scroller] {
+  overflow-y: auto;
+}
